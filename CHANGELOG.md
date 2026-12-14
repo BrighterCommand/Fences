@@ -11,6 +11,16 @@
 
 <!-- next-release -->
 
+## 9.0.3
+
+* Improve pipeline execution performance by [@iancooper](https://github.com/iancooper) in https://github.com/BrighterCommand/Fences/pull/96
+* Fix cleanup of discarded registry pipelines by [@iancooper](https://github.com/iancooper) in https://github.com/BrighterCommand/Fences/pull/97
+* Add net10.0 to all packages, and net8.0 to Paramore.Fences by [@iancooper](https://github.com/iancooper) in https://github.com/BrighterCommand/Fences/pull/108
+* Dependabot roll-up 2026-11-30 by [@iancooper](https://github.com/iancooper) in https://github.com/BrighterCommand/Fences/pull/109
+* Fix Core assembly selection in out-of-process benchmarks by [@gabisonia](https://github.com/gabisonia) in https://github.com/BrighterCommand/Fences/pull/107
+* Simplify preprocessor defines for modern .NET targets by [@iancooper](https://github.com/iancooper) in https://github.com/BrighterCommand/Fences/pull/110
+* Improve performance of synchronous callbacks in resilience pipelines by [@iancooper](https://github.com/iancooper) in https://github.com/BrighterCommand/Fences/pull/111
+
 ## 9.0.2
 
 * Stop circuit breakers keeping the ExecutionContext of the code that built them alive by [@iancooper](https://github.com/iancooper) in https://github.com/BrighterCommand/Fences/pull/68
