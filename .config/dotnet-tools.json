@@ -10,14 +10,14 @@
       "rollForward": false
     },
     "docfx": {
-      "version": "2.81.0",
+      "version": "2.82.0",
       "commands": [
         "docfx"
       ],
       "rollForward": false
     },
     "dotnet-reportgenerator-globaltool": {
-      "version": "5.6.1",
+      "version": "5.6.3",
       "commands": [
         "reportgenerator"
       ],
